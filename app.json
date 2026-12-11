@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "운메이트",
+    "slug": "woonmate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icons/bear.png",
+    "android": {
+      "package": "com.woonmate.woonmate",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM"
+      ]
+    },
+    "ios": { "bundleIdentifier": "com.woonmate.woonmate" },
+    "plugins": [
+      ["expo-audio", { "microphonePermission": false, "recordAudioAndroid": false, "enableBackgroundRecording": false, "enableBackgroundPlayback": false }],
+      "expo-sqlite",
+      "expo-notifications",
+      "expo-iap"
+    ]
+  }
+}
